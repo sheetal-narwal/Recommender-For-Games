@@ -24,9 +24,3 @@ Various approaches have been taken to create the system.
 * An object of the BM25 class is created with the tokenized corpus (dataset).
 * The user description is preprocessed and passed to the bm25 object to obtain the document scores. Documents with the highest scores are returned to the user filtered by price range entered by the user.
 * You can read about the module here - https://pypi.org/project/rank-bm25/
-
----
-You can access the application via: <br/>
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://recommender-for-games.streamlit.app/)
-
-You can view the data cleaning and analysis conducted on the dataset in this repository: [https://github.com/PranavP4tel/Steam-Games-Dataset](https://github.com/PranavP4tel/Steam-Games-Dataset)
